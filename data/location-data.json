@@ -15,12 +15,12 @@
   },
   "Garmin InReach": {
     "isLive": false,
-    "coordinates": "34.543290,-119.804813",
+    "coordinates": "34.416378,-119.673106",
     "speedInMph": 0.0,
     "directionInDegrees": "0.00 \u00b0 True",
-    "altitudeInFeet": 927.49,
+    "altitudeInFeet": 14.34,
     "lastMessageReceived": "Garmin received location (Automated)",
-    "lastMessageReceivedDateTimeUtc": "2026-12-07T00:02:45Z",
+    "lastMessageReceivedDateTimeUtc": "2026-12-09T20:52:00Z",
     "locationDataSource": "Garmin InReach Mini 2",
     "sourceWebsiteUrl": "https://share.garmin.com/TravisKool"
   }
