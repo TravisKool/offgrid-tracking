@@ -15,12 +15,12 @@
   },
   "Garmin InReach": {
     "isLive": false,
-    "coordinates": "34.394041,-119.523138",
+    "coordinates": "34.417301,-119.577233",
     "speedInMph": 0.0,
     "directionInDegrees": "0.00 \u00b0 True",
-    "altitudeInFeet": 60.93,
+    "altitudeInFeet": 100.92,
     "lastMessageReceived": "#1717 LOK Travis Kool 1-831-359-3812 https://puretrack.io/#travis-kool",
-    "lastMessageReceivedDateTimeUtc": "2026-12-12T21:54:45Z",
+    "lastMessageReceivedDateTimeUtc": "2026-12-13T20:59:47Z",
     "locationDataSource": "Garmin InReach Mini 2",
     "sourceWebsiteUrl": "https://share.garmin.com/TravisKool"
   }
